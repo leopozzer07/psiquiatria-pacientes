@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#3E1A6D">
+<meta name="description" content="Información clara y confiable sobre salud mental para pacientes y familias.">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Psiquiatría">
+<title>Psiquiatría by Corina</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="stylesheet" href="css/styles.css">
+<style>
+.topbar{padding-top:calc(12px + env(safe-area-inset-top,0px))}
+.install-hint{position:fixed;left:12px;right:12px;bottom:calc(84px + env(safe-area-inset-bottom,0px));z-index:40;background:#fff;border:1px solid var(--line);border-radius:18px;box-shadow:0 10px 30px rgba(50,15,90,.25);padding:14px 14px 12px;font-size:.9rem;animation:fade .25s ease}
+.install-hint b{color:var(--v800)}
+.install-hint .ih-t{display:block;font-size:1rem;margin-bottom:4px}
+.install-hint .ih-row{display:flex;gap:8px;margin-top:10px}
+.install-hint .ih-row button{flex:1;border:0;border-radius:12px;padding:10px;font-weight:700;font-size:.9rem}
+.install-hint .ih-ok{background:var(--grad);color:#fff}
+.install-hint .ih-no{background:var(--v100);color:var(--v700)}
+</style>
+</head>
+<body>
+<header class="topbar">
+  <button class="icon-btn" id="tbBack" aria-label="Volver"></button>
+  <div class="tb-title"><div class="t1" id="tbTitle">Psiquiatría by Corina</div><div class="t2" id="tbSub"></div></div>
+  <button class="sos-btn" id="tbSos" aria-label="Ayuda urgente"></button>
+</header>
+<main id="view"></main>
+<nav class="bnav"></nav>
+<script src="js/config.js"></script>
+<script src="js/data-pacientes.js"></script>
+<script src="js/app.js"></script>
+<script src="js/pwa.js"></script>
+</body>
+</html>
